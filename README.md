@@ -1,5 +1,8 @@
 # express-greeklish
 
+> [!IMPORTANT]
+> This project is archived and gets no more updates. Its successor is [Katharografo](https://katharografo.bampouris.eu), a web app that turns Greeklish into Greek on your own device. The code is at [theoklitosBam7/katharografo](https://github.com/theoklitosBam7/katharografo). Katharografo has no HTTP API, so the code here stays available for anyone who needs one.
+
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/theoklitosBam7/express-greeklish)
 
 Express API that converts Greeklish text to Greek and applies token-level spell checking.
